@@ -65,3 +65,5 @@ Otra funcionalidad de este apartado es que el usuario es capaz de ver la informa
 ### Tecnologías
 
 El proyecto cuenta un apartado en el que se hace referencia a las tecnologías que se han utilizado para llevarlo a cabo y en cada una de las imágenes de cada tecnología hay un link que redirige al usuario a la página de cada tecnología por si quiere conocer más al respecto. Este apartado puede encontrarse dando clic en _hamburger menu_ y luego en el botón _about_.
+
+![image10](https://github.com/DJNGOSolutions/DUI-OCR-Panel/blob/master/src/assets/img/wiki/about.jpeg)
