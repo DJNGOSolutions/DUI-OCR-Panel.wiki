@@ -9,3 +9,11 @@ La principal funcionalidad de DUI OCR PANEL es la de hacer un escaneo de imágen
 * Asegurarse que las resolución de la imagen permita entender con facilidad los datos contenidos en el DUI.
 
 Todas estas consideraciones buscan hacer que los resultados sean los mejores y que el usuario experimente ningún tipo de incomodidad al hacer uso del software.
+
+### Paso 1 - Carga de imágenes
+
+Para esta etapa, la aplicación cuenta con un _File Chooser_ para que el usuario pueda subir las imágenes de su DUI. Una vez estas esten cargadas, el usuario procederá a dar clic en el botón siguiente, confirmandole así al sistema que ya terminó con la carga de imágenes de su DUI.
+
+### Paso 2 - Corrección de datos
+
+Ya que el OCR desarrollado para el reconicimiento de datos no devuelve un resultado 100% acertado, la aplicación cuenta con un conjunto de campos para editar aquellos datos que puedan no estar correctos.
