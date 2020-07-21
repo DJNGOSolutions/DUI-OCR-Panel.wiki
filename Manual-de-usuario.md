@@ -12,8 +12,10 @@ Todas estas consideraciones buscan hacer que los resultados sean los mejores y q
 
 ### Paso 1 - Carga de imágenes
 
-Para esta etapa, la aplicación cuenta con un _File Chooser_ para que el usuario pueda subir las imágenes de su DUI. Una vez estas esten cargadas, el usuario procederá a dar clic en el botón siguiente, confirmandole así al sistema que ya terminó con la carga de imágenes de su DUI.
+Para esta etapa, la aplicación cuenta con un _File Chooser_ para que el usuario pueda subir las imágenes de su DUI. Una vez estas esten cargadas, el usuario procederá a dar clic en el botón _siguiente_, confirmandole así al sistema que ya terminó con la carga de imágenes de su DUI.
 
 ### Paso 2 - Corrección de datos
 
-Ya que el OCR desarrollado para el reconicimiento de datos no devuelve un resultado 100% acertado, la aplicación cuenta con un conjunto de campos para editar aquellos datos que puedan no estar correctos.
+Ya que el OCR desarrollado para el reconicimiento de datos no devuelve un resultado 100% acertado, la aplicación cuenta con un conjunto de campos para editar aquellos datos que puedan no estar correctos. Una vez se han realizado las debidas correciones, si es que las hay, el usuario deberá dar clic en el botón _siguiente_, confirmando de esta manera que estos son los datos que quieren que sean guardados.
+
+### Paso 3
